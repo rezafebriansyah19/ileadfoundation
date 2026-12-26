@@ -65,7 +65,7 @@ export const FOUNDERS_DATA = [
   {
     id: 'founder-farhan',
     isMainFounder: false,
-    name: 'Farhan Maulana',
+    name: 'Abdul Fatah Farhan',
     photo: farhanImg,
     role: {
       id: 'Co-Founder & Director of Programs',
