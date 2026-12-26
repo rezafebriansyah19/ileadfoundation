@@ -1,0 +1,113 @@
+/* ==========================================================================
+   I Lead Foundation — Design System Tokens
+   ========================================================================== */
+
+:root {
+  /* Primary Brand Colors */
+  --color-primary: #092B68;        /* Deep Navy */
+  --color-primary-light: #0757B8;  /* Royal Blue */
+  --color-gold: #F5AA00;           /* Gold */
+  --color-dark: #071B3B;           /* Dark Navy */
+  --color-white: #FFFFFF;          /* White */
+
+  /* Supporting Colors */
+  --color-background: #F5F7FA;     /* Light Gray */
+  --color-light-blue: #EAF2FC;     /* Light Blue */
+  --color-light-gold: #FFF5D9;     /* Soft Gold */
+  --color-text: #17243A;           /* Text Primary */
+  --color-text-secondary: #64748B; /* Text Secondary */
+  --color-border: #E2E8F0;         /* Border */
+
+  /* Semantic Aliases (mapped to official palette for consistency) */
+  --color-navy-primary: var(--color-primary);
+  --color-navy-deep: var(--color-dark);
+  --color-navy-dark: var(--color-dark);
+  --color-navy-soft: var(--color-primary-light);
+
+  --color-gold-primary: var(--color-gold);
+  --color-gold-light: #FFCA4D;
+  --color-gold-dark: #C98A00;
+  --color-gold-subtle: var(--color-light-gold);
+
+  --color-gray-light: var(--color-background);
+  --color-gray-subtle: var(--color-light-blue);
+  --color-gray-border: var(--color-border);
+  --color-gray-muted: #CBD5E1;
+  --color-text-primary: var(--color-text);
+
+  /* Semantic Status Colors */
+  --color-success: #15803D;
+  --color-success-bg: #ECFDF3;
+  --color-warning: #B45309;
+  --color-warning-bg: var(--color-light-gold);
+  --color-error: #DC2626;
+  --color-error-bg: #FEF2F2;
+  --color-info: var(--color-primary-light);
+  --color-info-bg: var(--color-light-blue);
+
+  /* Typography */
+  --font-heading: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Type Scale */
+  --text-xs: 0.75rem;      /* 12px */
+  --text-sm: 0.875rem;     /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-lg: 1.125rem;     /* 18px */
+  --text-xl: 1.25rem;      /* 20px */
+  --text-2xl: 1.5rem;      /* 24px */
+  --text-3xl: 1.875rem;    /* 30px */
+  --text-4xl: 2.25rem;     /* 36px */
+  --text-5xl: 3rem;        /* 48px */
+
+  /* Line Heights */
+  --leading-tight: 1.2;
+  --leading-snug: 1.35;
+  --leading-normal: 1.6;
+  --leading-relaxed: 1.75;
+
+  /* Spacing Scale */
+  --space-1: 0.25rem;   /* 4px */
+  --space-2: 0.5rem;    /* 8px */
+  --space-3: 0.75rem;   /* 12px */
+  --space-4: 1rem;      /* 16px */
+  --space-5: 1.25rem;   /* 20px */
+  --space-6: 1.5rem;    /* 24px */
+  --space-8: 2rem;      /* 32px */
+  --space-10: 2.5rem;   /* 40px */
+  --space-12: 3rem;     /* 48px */
+  --space-16: 4rem;     /* 64px */
+  --space-20: 5rem;     /* 80px */
+  --space-24: 6rem;     /* 96px */
+
+  /* Layout & Containers */
+  --container-max: 1240px;
+  --container-narrow: 920px;
+  --container-padding: 1.5rem;
+  --navbar-height: 76px;
+
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  /* Elevation & Shadows */
+  --shadow-xs: 0 1px 2px rgba(9, 43, 104, 0.05);
+  --shadow-sm: 0 2px 8px rgba(9, 43, 104, 0.06);
+  --shadow-md: 0 6px 20px rgba(9, 43, 104, 0.09);
+  --shadow-lg: 0 12px 32px rgba(9, 43, 104, 0.14);
+
+  /* Transitions */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 400ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Z-index Layers */
+  --z-base: 1;
+  --z-dropdown: 20;
+  --z-sticky: 30;
+  --z-drawer: 40;
+  --z-modal: 50;
+}

@@ -1,0 +1,413 @@
+{
+  "brand": {
+    "name": "I Lead Foundation",
+    "fullName": "Organization Leadership Development",
+    "tagline": "Empowering People. Building Better Organizations. Creating a Stronger Future."
+  },
+  "nav": {
+    "home": "Home",
+    "aboutGroup": "Organization",
+    "about": "About",
+    "programsGroup": "Programs & Impact",
+    "focusAreas": "Focus Areas",
+    "programs": "Programs",
+    "founders": "Founders",
+    "team": "Our Team",
+    "newsGroup": "Publications",
+    "news": "News & Events",
+    "events": "Events",
+    "gallery": "Gallery",
+    "partnership": "Partnership",
+    "volunteer": "Volunteer",
+    "transparency": "Transparency",
+    "contact": "Contact",
+    "privacy": "Privacy Policy"
+  },
+  "actions": {
+    "collaborate": "Collaborate With Us",
+    "discoverMission": "Explore Our Mission",
+    "explorePrograms": "Explore Our Programs",
+    "exploreMore": "Explore More",
+    "learnMore": "Learn More",
+    "viewDetails": "View Details",
+    "viewAll": "View All",
+    "backToList": "Back to List",
+    "partnerWithUs": "Become Our Partner",
+    "contactUs": "Contact Us",
+    "joinVolunteer": "Join as Volunteer",
+    "submit": "Submit Inquiry",
+    "reset": "Reset",
+    "switchLanguage": "Switch Language",
+    "menu": "Menu",
+    "close": "Close",
+    "searchPlaceholder": "Search articles or topics...",
+    "allCategories": "All Categories"
+  },
+  "layout": {
+    "skipToContent": "Skip to main content",
+    "footerRights": "All Rights Reserved.",
+    "footerAbout": "An independent, inclusive, and forward-thinking organization committed to developing leadership, strengthening organizations, empowering people, and creating sustainable positive impact.",
+    "footerCtaTitle": "Ready to Collaborate for Sustainable Impact?",
+    "footerCtaDesc": "Open for corporate CSR partnerships, government agency synergy, universities, and private institutions.",
+    "footerExplore": "Organization & Governance",
+    "footerPrograms": "Focus & Programs",
+    "footerEngage": "Engagement & Legal",
+    "footerConnect": "Contact & Legal"
+  },
+  "states": {
+    "loading": "Loading information...",
+    "emptyTitle": "No Items Found",
+    "emptyDescription": "There are no items matching your current filter or search query."
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Organization Leadership Development",
+      "headline": "Empowering People. Building Better Organizations. Creating a Stronger Future.",
+      "supporting": "I Lead Foundation is committed to developing ethical leadership, strengthening organizational capacity, and empowering communities through collaboration, innovation, and meaningful action.",
+      "primaryCta": "Explore Our Mission",
+      "secondaryCta": "Work With Us"
+    },
+    "intro": {
+      "eyebrow": "About Us",
+      "title": "Who We Are",
+      "description": "I Lead Foundation is an organization focused on developing leadership, strengthening institutions, and empowering people to create meaningful and sustainable impact.",
+      "cta": "Discover Our Story"
+    },
+    "visionMission": {
+      "eyebrow": "Institutional Direction",
+      "title": "Vision & Mission",
+      "visionTitle": "Vision",
+      "visionText": "To cultivate capable, ethical, and visionary leaders who strengthen organizations and contribute to a better future.",
+      "missionTitle": "Mission",
+      "missions": [
+        "Develop leadership capacity and human potential.",
+        "Strengthen organizational effectiveness and governance.",
+        "Empower communities through education and collaboration.",
+        "Encourage innovation and sustainable development.",
+        "Build strategic partnerships across sectors."
+      ]
+    },
+    "focusAreas": {
+      "eyebrow": "Pillars of Impact",
+      "title": "Focus Areas",
+      "subtitle": "Six integrated pillars dedicated to leadership development, institutional capacity, and community empowerment."
+    },
+    "programs": {
+      "eyebrow": "Featured Initiatives",
+      "title": "Our Programs",
+      "subtitle": "Structured initiatives focused on leadership mentorship, digital readiness, economic resilience, and humanitarian action."
+    },
+    "impact": {
+      "eyebrow": "Impact Framework",
+      "title": "Creating Meaningful Impact",
+      "subtitle": "Four core pillars of long-term value created alongside government partners, enterprises, universities, NGOs, and communities."
+    },
+    "founders": {
+      "eyebrow": "FOUNDING BOARD",
+      "title": "Visionary Leadership. One Purpose. A Lasting Impact.",
+      "subtitle": "Built on shared values, collective vision, and a commitment to meaningful change, the founding team established I Lead Foundation to contribute to leadership development and community empowerment.",
+      "cta": "View Full Founder Profiles"
+    },
+    "events": {
+      "eyebrow": "Upcoming Agenda",
+      "title": "Upcoming Events & Forums",
+      "subtitle": "Official schedule of leadership symposia, digital governance workshops, and community summits."
+    },
+    "news": {
+      "eyebrow": "News & Events",
+      "title": "Latest News & Insights",
+      "subtitle": "Editorial articles on ethical leadership, digital readiness, and community empowerment."
+    },
+    "partnershipCta": {
+      "eyebrow": "Strategic Collaboration",
+      "title": "Together, We Can Create Greater Impact",
+      "description": "We believe meaningful change happens through collaboration. Join us in building stronger organizations and empowering communities.",
+      "button": "Become Our Partner"
+    },
+    "contactCta": {
+      "title": "Let's Build a Better Future Together.",
+      "description": "Connect with I Lead Foundation and become part of meaningful initiatives that empower people and strengthen organizations.",
+      "primary": "Contact Us",
+      "secondary": "Explore Partnership"
+    }
+  },
+  "pages": {
+    "home": { "title": "Home" },
+    "about": {
+      "title": "About Us",
+      "subtitle": "Learn about the identity, background, core values, and founding objectives of I Lead Foundation.",
+      "introTitle": "Institutional Identity",
+      "introText": "I Lead Foundation (Organization Leadership Development) is an independent, inclusive, and forward-thinking organization dedicated to developing leadership, strengthening institutions, and empowering communities with professionalism and transparency.",
+      "historyTitle": "Background & Founding Story",
+      "historyText": "Driven by a shared commitment to ethical leadership and modern organizational governance, four founders—Kurnia Rahman, S.E., Okka Aditya, S.H., Farhan Maulana, and Muhammad Reza. FR—established I Lead Foundation to build an inclusive, trustworthy, and cross-sector institution.",
+      "valuesTitle": "Organizational Values",
+      "values": [
+        { "title": "Integrity & Trust", "desc": "Upholding honesty, universal ethics, and moral accountability in every decision." },
+        { "title": "Professionalism", "desc": "Managing programs and institutional governance with measurable, modern standards." },
+        { "title": "Inclusive Collaboration", "desc": "Building synergy across governments, businesses, academic institutions, NGOs, and global communities." },
+        { "title": "Sustainable Innovation", "desc": "Leveraging technology and modern educational methods to expand social impact." }
+      ],
+      "objectivesTitle": "Core Objectives",
+      "objectives": [
+        "Develop organizational leaders who are managerially competent and ethically grounded.",
+        "Deliver impactful community-based education, social, and economic empowerment programs.",
+        "Promote openness of information and nonprofit governance aligned with international standards."
+      ],
+      "readinessEyebrow": "Cross-Sector Collaboration Readiness",
+      "readinessTitle": "A Trusted Partner for Corporations, Government & Private Institutions",
+      "readinessSubtitle": "I Lead Foundation operates with modern governance standards to collaborate seamlessly on CSR/ESG initiatives, leadership capacity building, policy dialogue, and measurable community empowerment.",
+      "readinessPillars": [
+        { "title": "Impactful CSR & ESG Programs", "desc": "Design and delivery of measurable, transparent, and sustainable corporate social responsibility initiatives." },
+        { "title": "Government & Public Sector Synergy", "desc": "Partnerships in youth leadership training, civic organization strengthening, and national digital literacy." },
+        { "title": "Academia & Private Sector", "desc": "Joint social enterprise incubation, mentorship scholarships, and international knowledge exchange forums." }
+      ]
+    },
+    "focusAreas": {
+      "title": "Focus Areas",
+      "subtitle": "Six strategic pillars guiding the programs and community service of I Lead Foundation.",
+      "highlightsLabel": "Key Scope & Deliverables",
+      "allPillars": "All 6 Pillars",
+      "proposeCollaboration": "Collaborate on This Pillar",
+      "methodologyEyebrow": "Delivery Approach",
+      "methodologyTitle": "How We Partner With Institutions",
+      "methodologySubtitle": "Each focus area is executed with modern program management standards tailored for corporations, government agencies, and private institutions.",
+      "methodologySteps": [
+        { "step": "01", "title": "Needs Mapping & Alignment", "desc": "Aligning corporate CSR goals, public policy mandates, or institutional priorities with real community needs." },
+        { "step": "02", "title": "Structured Execution", "desc": "Delivering curated curricula, expert mentorship, and accountable field governance." },
+        { "step": "03", "title": "Impact Evaluation & Reporting", "desc": "Providing transparent outcome documentation and measurable reporting for all stakeholders." }
+      ]
+    },
+    "programs": {
+      "title": "Our Programs",
+      "subtitle": "Strategic programs and initiatives of I Lead Foundation across all focus areas.",
+      "flagshipBadge": "Flagship Initiative",
+      "searchPlaceholder": "Search program title or topic...",
+      "partnerBandEyebrow": "Program Partnerships",
+      "partnerBandTitle": "Co-Fund or Scale Impact Programs With Your Institution",
+      "partnerBandSubtitle": "Every I Lead Foundation program is structured for corporate CSR alignment, government agency synergy, and academic or private-sector collaboration.",
+      "partnerModels": [
+        { "title": "Full Sponsorship / Co-Branding", "desc": "Launch a dedicated cohort under your institution's joint banner with comprehensive impact reporting." },
+        { "title": "Participant Scholarship Support", "desc": "Sponsor emerging leaders and community builders from priority regions to join structured mentorship." },
+        { "title": "Regional Expansion Synergy", "desc": "Scale proven program curricula to your company's operational areas or public-sector focus regions." }
+      ]
+    },
+    "programDetail": {
+      "title": "Program Details",
+      "overviewTitle": "Executive Program Overview",
+      "duration": "Duration",
+      "location": "Location",
+      "status": "Status",
+      "category": "Focus Area",
+      "objectives": "Measurable Objectives & Outcomes",
+      "partnerCalloutTitle": "Strategic Value for Institutional Partners",
+      "partnerCalloutDesc": "Designed with transparent governance, clear outcome indicators, and verifiable documentation—making it ideal for corporate CSR mandates and public-sector empowerment programs.",
+      "sponsorCta": "Partner on This Program",
+      "notFound": "The requested program could not be found."
+    },
+    "founders": {
+      "title": "Our Founders",
+      "subtitle": "The four individuals who initiated I Lead Foundation around a shared collective vision.",
+      "mainFounderBadge": "Main Founder",
+      "coFounderBadge": "Co-Founder",
+      "responsibilitiesTitle": "Key Responsibilities"
+    },
+    "team": {
+      "title": "Our Team",
+      "subtitle": "Operational divisions and governance structure supporting programs, technology, compliance, and institutional partnerships.",
+      "leadershipEyebrow": "Founding Board & Core Leadership",
+      "leadershipTitle": "Guided by Dedicated Leadership",
+      "leadershipSubtitle": "I Lead Foundation combines strategic leadership, legal governance, program management, and digital innovation.",
+      "divisionsEyebrow": "Operational Architecture",
+      "divisionsTitle": "Four Core Execution Divisions",
+      "divisionsSubtitle": "Each division is structured to ensure program quality and seamless coordination for corporate and public-sector partners.",
+      "assuranceEyebrow": "Institutional Standards",
+      "assuranceTitle": "Governance Commitment for Strategic Partners",
+      "assuranceItems": [
+        { "title": "Legal & Governance Compliance", "desc": "Every partnership is backed by orderly, transparent, and accountable institutional documentation." },
+        { "title": "Measurable Program Delivery", "desc": "Planning and field execution teams operate with clear outcome indicators and regular evaluations." },
+        { "title": "Digital Reporting Infrastructure", "desc": "Information systems ensure data transparency and verifiable activity documentation." }
+      ]
+    },
+    "news": {
+      "title": "News & Stories",
+      "subtitle": "Insights, reflections, and updates on leadership, education, and community empowerment.",
+      "featuredBadge": "Featured Story",
+      "tabNews": "News & Insights",
+      "tabEvents": "Events & Forums",
+      "upcomingEventsTitle": "Upcoming Forums & Events",
+      "upcomingEventsSubtitle": "Leadership symposia, governance workshops, and cross-sector gatherings with institutional partners."
+    },
+    "newsDetail": {
+      "title": "News Details",
+      "publishedAt": "Published",
+      "author": "Author",
+      "notFound": "The requested article could not be found."
+    },
+    "events": {
+      "title": "Events & Agenda",
+      "subtitle": "Official forums, symposia, and workshops hosted by I Lead Foundation.",
+      "featuredBadge": "Featured Upcoming Forum",
+      "cohostCta": "Partner on This Forum",
+      "partnerBandEyebrow": "Event & Forum Partnerships",
+      "partnerBandTitle": "Partner as a Co-Host, Speaker, or Forum Sponsor",
+      "partnerBandSubtitle": "Corporations, government agencies, universities, and partner institutions can collaborate in hosting leadership symposia and capacity-building workshops.",
+      "partnerModels": [
+        { "title": "Co-Host & Strategic Partner", "desc": "Jointly host national or international leadership forums featuring expert speakers and policy leaders." },
+        { "title": "Forum Sponsorship & Access", "desc": "Sponsor participation for emerging youth leaders, researchers, and regional community builders." },
+        { "title": "Tailored Institutional Workshops", "desc": "Custom leadership and governance training sessions designed for partner organizations." }
+      ]
+    },
+    "eventDetail": {
+      "title": "Event Details",
+      "date": "Date",
+      "time": "Time",
+      "location": "Location",
+      "status": "Registration Status",
+      "agenda": "Program Agenda",
+      "notFound": "The requested event could not be found."
+    },
+    "gallery": {
+      "title": "Media Gallery",
+      "subtitle": "Photographs from leadership sessions, community forums, and empowerment activities."
+    },
+    "partnership": {
+      "title": "Strategic Partnership",
+      "subtitle": "Collaborate with I Lead Foundation to expand impact in education, leadership, and humanitarian action.",
+      "partnersEyebrow": "Collaboration Network",
+      "partnersTitle": "Our Strategic Partners",
+      "partnersSubtitle": "Organizations and ventures collaborating with I Lead Foundation to advance leadership development and community empowerment.",
+      "visitWebsite": "Visit Partner Website",
+      "whyEyebrow": "Partnership Advantage",
+      "whyTitle": "Why Partner With I Lead Foundation",
+      "whyItems": [
+        { "title": "Accountable Governance", "desc": "Structured, documented, and transparent program reporting tailored for corporate and public-sector standards." },
+        { "title": "Measurable & Relevant Impact", "desc": "Programs designed to address real needs in human development, leadership, and community resilience." },
+        { "title": "Flexible Collaboration Models", "desc": "Adaptable to corporate CSR/ESG mandates, government agency initiatives, and academic partnerships." }
+      ],
+      "benefitsTitle": "Strategic Collaboration Models",
+      "benefits": [
+        "Youth leadership and scholarship program partnerships.",
+        "Research, publication, and international dialogue support.",
+        "Corporate Social Responsibility (CSR) and local economic empowerment.",
+        "Digital infrastructure synergy for partner social institutions."
+      ],
+      "fastTrackTitle": "Direct Institutional Desk",
+      "fastTrackDesc": "For formal proposals or direct partnership discussions, reach our team via:",
+      "formTitle": "Partnership Inquiry Form"
+    },
+    "volunteer": {
+      "title": "Volunteer Program",
+      "subtitle": "Join the I Lead Foundation volunteer network to contribute directly to community empowerment.",
+      "pillarsTitle": "Why Volunteer With Us?",
+      "pillars": [
+        "Participate in education, leadership, and humanitarian initiatives.",
+        "Receive capacity building and join a collaborative network.",
+        "Contribute flexibly according to your expertise and location."
+      ],
+      "formTitle": "Volunteer Registration Form"
+    },
+    "transparency": {
+      "title": "Transparency & Reports",
+      "subtitle": "Our commitment to open, accountable, and publicly verifiable governance.",
+      "pillarsEyebrow": "Accountability Standards",
+      "pillarsTitle": "Four Pillars of Institutional Transparency",
+      "pillars": [
+        { "title": "Open Information", "desc": "Regular publication of governance structures, program direction, and foundation activity outcomes." },
+        { "title": "Financial Accountability", "desc": "Orderly, structured, and traceable recordkeeping of fund receipts and program disbursements." },
+        { "title": "Compliance & Ethics", "desc": "Operating in strict accordance with applicable regulations and institutional codes of conduct." },
+        { "title": "Impact Evaluation", "desc": "Indicator-based program outcome measurement tailored for corporate and public-sector partners." }
+      ],
+      "docsEyebrow": "Public Repository",
+      "docsTitle": "Governance Documents & Reports",
+      "docsSubtitle": "Filter by category to review governance frameworks, financial summaries, and program impact reports.",
+      "allDocs": "All Documents",
+      "viewBrief": "View Document Summary",
+      "requestCopy": "Request Official Copy",
+      "dueDiligenceEyebrow": "Partner Due Diligence",
+      "dueDiligenceTitle": "Open for Corporate & Public-Sector Due Diligence",
+      "dueDiligenceDesc": "Corporations, government agencies, and partner institutions may request official governance profiles, compliance records, and program reports for CSR or institutional collaboration.",
+      "statusLabel": "Status",
+      "yearLabel": "Year"
+    },
+    "contact": {
+      "title": "Contact Us",
+      "subtitle": "We welcome general inquiries, program collaborations, and institutional correspondence.",
+      "channelsEyebrow": "Official Channels",
+      "channelsTitle": "Connect Directly With Our Team",
+      "infoTitle": "Official Contact Information",
+      "addressLabel": "Secretariat",
+      "addressValue": "Indonesia",
+      "emailLabel": "Official Email",
+      "emailValue": "IleadFoundation19@gmail.com",
+      "emailAction": "Send Official Email",
+      "whatsappLabel": "Official WhatsApp",
+      "whatsappValue": "085603088178",
+      "whatsappAction": "Chat on WhatsApp",
+      "hoursLabel": "Office Hours",
+      "hoursValue": "Monday – Friday, 09:00 – 17:00 WIB",
+      "deskEyebrow": "Correspondence Desk",
+      "deskTitle": "Institutional Communication Services",
+      "deskSubtitle": "Our team is ready to follow up on inquiries from corporations, government agencies, academic institutions, and the general public.",
+      "deskItems": [
+        { "title": "Corporations & CSR Programs", "desc": "Exploratory discussions on CSR initiatives, event sponsorship, and human capital development." },
+        { "title": "Government & Public Agencies", "desc": "Coordination on youth leadership programs, policy dialogues, and community empowerment." },
+        { "title": "Media, Academia & Volunteers", "desc": "Interview requests, joint research collaborations, and volunteer engagement inquiries." }
+      ],
+      "formTitle": "Send an Official Message"
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "subtitle": "I Lead Foundation's commitment to protecting visitor privacy and information.",
+      "sections": [
+        {
+          "heading": "1. Information Collection",
+          "body": "I Lead Foundation respects the privacy of every visitor. Information submitted via our contact, partnership, or volunteer forms is used solely for institutional correspondence and program coordination."
+        },
+        {
+          "heading": "2. Language Preference",
+          "body": "Your selected language (Indonesian or English) is stored locally in your browser to preserve navigation continuity across pages."
+        },
+        {
+          "heading": "3. Data Security & Confidentiality",
+          "body": "We safeguard the confidentiality of visitor information and do not sell or share personal details with third parties without lawful consent."
+        }
+      ]
+    },
+    "notFound": {
+      "title": "Page Not Found",
+      "description": "Sorry, the page you are looking for does not exist or has been moved.",
+      "backHome": "Back to Home"
+    }
+  },
+  "forms": {
+    "successTitle": "Inquiry Submitted",
+    "successMessage": "Thank you for contacting I Lead Foundation. Our team will review your submission and follow up with you shortly.",
+    "fields": {
+      "fullName": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone / WhatsApp Number",
+      "organization": "Organization / Institution",
+      "partnershipType": "Partnership Type",
+      "interestArea": "Volunteer Interest Area",
+      "city": "City / Location",
+      "subject": "Subject",
+      "message": "Message / Inquiry Details"
+    },
+    "options": {
+      "select": "-- Select an Option --",
+      "programPartner": "Program Partnership",
+      "csr": "CSR / Philanthropic Support",
+      "academic": "Academic / Research Collaboration",
+      "media": "Media & Publication Partner",
+      "education": "Education & Mentoring",
+      "event": "Event & Logistics Support",
+      "digital": "Technology & Digital Media",
+      "humanitarian": "Social & Humanitarian Action"
+    },
+    "errors": {
+      "required": "This field is required.",
+      "email": "Please enter a valid email address.",
+      "minLength": "Message must be at least 10 characters."
+    }
+  }
+}

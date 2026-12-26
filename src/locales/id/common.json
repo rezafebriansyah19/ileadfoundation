@@ -1,0 +1,413 @@
+{
+  "brand": {
+    "name": "I Lead Foundation",
+    "fullName": "Organization Leadership Development",
+    "tagline": "Empowering People. Building Better Organizations. Creating a Stronger Future."
+  },
+  "nav": {
+    "home": "Beranda",
+    "aboutGroup": "Organisasi",
+    "about": "Tentang Kami",
+    "programsGroup": "Program & Dampak",
+    "focusAreas": "Fokus Bidang",
+    "programs": "Program",
+    "founders": "Pendiri",
+    "team": "Tim Kami",
+    "newsGroup": "Publikasi",
+    "news": "Berita & Acara",
+    "events": "Acara",
+    "gallery": "Galeri",
+    "partnership": "Kemitraan",
+    "volunteer": "Relawan",
+    "transparency": "Transparansi",
+    "contact": "Kontak",
+    "privacy": "Kebijakan Privasi"
+  },
+  "actions": {
+    "collaborate": "Kolaborasi Bersama Kami",
+    "discoverMission": "Jelajahi Misi Kami",
+    "explorePrograms": "Lihat Program Kami",
+    "exploreMore": "Jelajahi Lebih Lanjut",
+    "learnMore": "Pelajari Lebih Lanjut",
+    "viewDetails": "Lihat Detail",
+    "viewAll": "Lihat Semua",
+    "backToList": "Kembali ke Daftar",
+    "partnerWithUs": "Jadi Mitra Kami",
+    "contactUs": "Hubungi Kami",
+    "joinVolunteer": "Daftar Relawan",
+    "submit": "Kirim Pengajuan",
+    "reset": "Atur Ulang",
+    "switchLanguage": "Ganti Bahasa",
+    "menu": "Menu",
+    "close": "Tutup",
+    "searchPlaceholder": "Cari artikel atau topik...",
+    "allCategories": "Semua Kategori"
+  },
+  "layout": {
+    "skipToContent": "Langsung ke konten utama",
+    "footerRights": "Seluruh hak cipta dilindungi.",
+    "footerAbout": "Organisasi independen, inklusif, dan berorientasi masa depan yang berkomitmen mengembangkan kepemimpinan, memperkuat organisasi, memberdayakan manusia, dan menciptakan dampak positif berkelanjutan.",
+    "footerCtaTitle": "Siap Berkolaborasi untuk Dampak Berkelanjutan?",
+    "footerCtaDesc": "Terbuka untuk kemitraan CSR perusahaan, sinergi lembaga negara, universitas, dan institusi swasta.",
+    "footerExplore": "Organisasi & Tata Kelola",
+    "footerPrograms": "Fokus & Program",
+    "footerEngage": "Keterlibatan & Legal",
+    "footerConnect": "Kontak & Legal"
+  },
+  "states": {
+    "loading": "Memuat informasi...",
+    "emptyTitle": "Belum Ada Data Tersedia",
+    "emptyDescription": "Tidak ada item yang sesuai dengan filter atau pencarian Anda saat ini."
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Organization Leadership Development",
+      "headline": "Memberdayakan Manusia. Membangun Organisasi Lebih Baik. Menciptakan Masa Depan Lebih Kuat.",
+      "supporting": "I Lead Foundation berkomitmen mengembangkan kepemimpinan beretika, memperkuat kapasitas organisasi, serta memberdayakan komunitas melalui kolaborasi, inovasi, dan aksi nyata.",
+      "primaryCta": "Jelajahi Misi Kami",
+      "secondaryCta": "Bekerja Sama Dengan Kami"
+    },
+    "intro": {
+      "eyebrow": "Tentang Kami",
+      "title": "Siapa Kami",
+      "description": "I Lead Foundation adalah organisasi yang berfokus pada pengembangan kepemimpinan, penguatan institusi, serta pemberdayaan masyarakat untuk menciptakan dampak bermakna dan berkelanjutan.",
+      "cta": "Temukan Kisah Kami"
+    },
+    "visionMission": {
+      "eyebrow": "Arah Kelembagaan",
+      "title": "Visi & Misi",
+      "visionTitle": "Visi",
+      "visionText": "Melahirkan pemimpin yang cakap, beretika, dan visioner untuk memperkuat organisasi serta berkontribusi bagi masa depan yang lebih baik.",
+      "missionTitle": "Misi",
+      "missions": [
+        "Mengembangkan kapasitas kepemimpinan dan potensi manusia.",
+        "Memperkuat efektivitas dan tata kelola organisasi.",
+        "Memberdayakan komunitas melalui pendidikan dan kolaborasi.",
+        "Mendorong inovasi serta pembangunan berkelanjutan.",
+        "Membangun kemitraan strategis lintas sektor."
+      ]
+    },
+    "focusAreas": {
+      "eyebrow": "Pilar Kontribusi",
+      "title": "Fokus Bidang Strategis",
+      "subtitle": "Enam pilar pengabdian terpadu untuk mengembangkan kepemimpinan, kapasitas organisasi, dan pemberdayaan masyarakat."
+    },
+    "programs": {
+      "eyebrow": "Inisiatif Unggulan",
+      "title": "Program Kami",
+      "subtitle": "Program terstruktur dalam pembinaan kepemimpinan, kesiapan digital, kemandirian ekonomi, dan aksi kemanusiaan."
+    },
+    "impact": {
+      "eyebrow": "Kerangka Dampak",
+      "title": "Menciptakan Dampak Bermakna",
+      "subtitle": "Empat pilar penciptaan nilai jangka panjang yang kami bangun bersama mitra pemerintah, perusahaan, universitas, NGO, dan komunitas."
+    },
+    "founders": {
+      "eyebrow": "DEWAN PENDIRI",
+      "title": "Kepemimpinan Visioner. Satu Visi. Dampak Berkelanjutan.",
+      "subtitle": "Dibangun di atas nilai bersama, visi kolektif, dan komitmen terhadap perubahan bermakna, para pendiri memprakarsai I Lead Foundation untuk berkontribusi pada pengembangan kepemimpinan dan pemberdayaan masyarakat.",
+      "cta": "Lihat Profil Lengkap Pendiri"
+    },
+    "events": {
+      "eyebrow": "Agenda Mendatang",
+      "title": "Acara & Forum Terdekat",
+      "subtitle": "Jadwal simposium kepemimpinan, lokakarya tata kelola digital, dan temu komunitas."
+    },
+    "news": {
+      "eyebrow": "Berita & Acara",
+      "title": "Berita & Gagasan Terbaru",
+      "subtitle": "Artikel editorial mengenai kepemimpinan beretika, kesiapan digital, dan pemberdayaan komunitas."
+    },
+    "partnershipCta": {
+      "eyebrow": "Kolaborasi Strategis",
+      "title": "Bersama, Kita Dapat Menciptakan Dampak Lebih Besar",
+      "description": "Kami percaya perubahan bermakna lahir melalui kolaborasi. Bergabunglah bersama kami membangun organisasi yang lebih kuat dan memberdayakan komunitas.",
+      "button": "Jadi Mitra Kami"
+    },
+    "contactCta": {
+      "title": "Mari Bangun Masa Depan Lebih Baik Bersama.",
+      "description": "Terhubung dengan I Lead Foundation dan jadilah bagian dari inisiatif bermakna yang memberdayakan manusia dan memperkuat organisasi.",
+      "primary": "Hubungi Kami",
+      "secondary": "Jelajahi Kemitraan"
+    }
+  },
+  "pages": {
+    "home": { "title": "Beranda" },
+    "about": {
+      "title": "Tentang Kami",
+      "subtitle": "Mengenal identitas, latar belakang, nilai organisasi, dan tujuan pendirian I Lead Foundation.",
+      "introTitle": "Identitas Kelembagaan",
+      "introText": "I Lead Foundation (Organization Leadership Development) adalah organisasi independen, inklusif, dan berorientasi masa depan yang berfokus pada pengembangan kepemimpinan, penguatan institusi, dan pemberdayaan masyarakat secara transparan.",
+      "historyTitle": "Latar Belakang & Kisah Pendirian",
+      "historyText": "Berawal dari kepedulian terhadap pentingnya kepemimpinan beretika dan tata kelola organisasi modern, empat pendiri—Kurnia Rahman, S.E., Okka Aditya, S.H., Farhan Maulana, dan Muhammad Reza. FR—menyatukan gagasan untuk mendirikan I Lead Foundation sebagai lembaga yang inklusif, profesional, dan kolaboratif lintas sektor.",
+      "valuesTitle": "Nilai-Nilai Organisasi",
+      "values": [
+        { "title": "Integritas & Kepercayaan", "desc": "Menjunjung tinggi kejujuran, etika universal, dan akuntabilitas dalam setiap keputusan." },
+        { "title": "Profesionalisme", "desc": "Mengelola program dan tata kelola organisasi secara terukur, modern, dan transparan." },
+        { "title": "Kolaborasi Inklusif", "desc": "Terbuka bermitra dengan pemerintah, korporasi, lembaga pendidikan, NGO, dan komunitas internasional." },
+        { "title": "Inovasi Berkelanjutan", "desc": "Memanfaatkan teknologi dan pendekatan edukatif mutakhir untuk memperluas dampak." }
+      ],
+      "objectivesTitle": "Tujuan Utama",
+      "objectives": [
+        "Mencetak kader pemimpin organisasi yang kompeten secara manajerial dan kokoh secara etika.",
+        "Mengembangkan program pendidikan, sosial, dan pemberdayaan ekonomi berbasis komunitas.",
+        "Mendorong keterbukaan informasi dan tata kelola organisasi nirlaba berstandar internasional."
+      ],
+      "readinessEyebrow": "Kesiapan Kolaborasi Lintas Sektor",
+      "readinessTitle": "Mitra Terpercaya bagi Perusahaan, Lembaga Negara & Swasta",
+      "readinessSubtitle": "I Lead Foundation dirancang dengan standar tata kelola modern agar siap bersinergi dalam program CSR, penguatan kapasitas SDM, riset kebijakan kepemimpinan, dan pemberdayaan masyarakat terukur.",
+      "readinessPillars": [
+        { "title": "Program CSR & ESG Berdampak", "desc": "Desain dan implementasi program tanggung jawab sosial perusahaan yang terukur, transparan, dan berkelanjutan." },
+        { "title": "Sinergi Lembaga Negara & Publik", "desc": "Kemitraan pelatihan kepemimpinan pemuda, penguatan organisasi masyarakat, dan literasi digital nasional." },
+        { "title": "Akademisi & Sektor Swasta", "desc": "Kolaborasi inkubasi kewirausahaan sosial, beasiswa pembinaan, dan forum pertukaran gagasan internasional." }
+      ]
+    },
+    "focusAreas": {
+      "title": "Fokus Bidang",
+      "subtitle": "Enam pilar strategis yang menjadi arah utama pengembangan program dan pengabdian I Lead Foundation.",
+      "highlightsLabel": "Ruang Lingkup & Keluaran Utama",
+      "allPillars": "Semua 6 Pilar",
+      "proposeCollaboration": "Ajukan Kolaborasi Bidang Ini",
+      "methodologyEyebrow": "Pendekatan Implementasi",
+      "methodologyTitle": "Bagaimana Kami Bekerja Bersama Mitra",
+      "methodologySubtitle": "Setiap fokus bidang dijalankan dengan standar manajemen program modern agar relevan bagi perusahaan, lembaga negara, maupun institusi swasta.",
+      "methodologySteps": [
+        { "step": "01", "title": "Pemetaan Kebutuhan & Strategi", "desc": "Menyelaraskan tujuan CSR, kebijakan publik, atau mandat institusi mitra dengan kebutuhan komunitas." },
+        { "step": "02", "title": "Pelaksanaan Terstruktur", "desc": "Menghadirkan kurikulum, mentor ahli, dan tata kelola lapangan yang terukur dan akuntabel." },
+        { "step": "03", "title": "Evaluasi & Pelaporan Dampak", "desc": "Menyajikan dokumentasi hasil dan pelaporan transparan bagi seluruh pemangku kepentingan." }
+      ]
+    },
+    "programs": {
+      "title": "Program",
+      "subtitle": "Daftar program dan inisiatif strategis I Lead Foundation di seluruh fokus bidang.",
+      "flagshipBadge": "Program Unggulan",
+      "searchPlaceholder": "Cari nama atau topik program...",
+      "partnerBandEyebrow": "Kemitraan Program",
+      "partnerBandTitle": "Dukung atau Skalakan Program Bersama Institusi Anda",
+      "partnerBandSubtitle": "Setiap program I Lead Foundation terbuka untuk kolaborasi pendanaan CSR, sinergi kementerian/lembaga, maupun kemitraan kampus dan swasta.",
+      "partnerModels": [
+        { "title": "Sponsor Penuh / Co-Branding", "desc": "Penyelenggaraan angkatan khusus atas nama kolaborasi institusi Anda dengan pelaporan dampak terpadu." },
+        { "title": "Dukungan Beasiswa Peserta", "desc": "Membiayai keikutsertaan talenta muda berprestasi dan penggerak komunitas dari wilayah prioritas." },
+        { "title": "Sinergi Implementasi Daerah", "desc": "Perluasan jangkauan program ke wilayah operasional perusahaan atau daerah binaan lembaga negara." }
+      ]
+    },
+    "programDetail": {
+      "title": "Detail Program",
+      "overviewTitle": "Ringkasan Eksekutif Program",
+      "duration": "Durasi",
+      "location": "Lokasi",
+      "status": "Status",
+      "category": "Fokus Bidang",
+      "objectives": "Tujuan & Keluaran Terukur",
+      "partnerCalloutTitle": "Nilai Strategis bagi Mitra Institusi",
+      "partnerCalloutDesc": "Program ini dirancang dengan tata kelola yang akuntabel, indikator capaian yang jelas, dan dokumentasi terbuka sehingga sesuai untuk mandat CSR perusahaan maupun program pemberdayaan lembaga publik.",
+      "sponsorCta": "Ajukan Kemitraan Program",
+      "notFound": "Program yang Anda cari tidak ditemukan."
+    },
+    "founders": {
+      "title": "Pendiri Kami",
+      "subtitle": "Empat individu yang memprakarsai berdirinya I Lead Foundation dengan satu visi bersama.",
+      "mainFounderBadge": "Pendiri Utama",
+      "coFounderBadge": "Co-Founder",
+      "responsibilitiesTitle": "Tanggung Jawab Utama"
+    },
+    "team": {
+      "title": "Tim Kami",
+      "subtitle": "Struktur divisi operasional dan tata kelola yang mendukung program, teknologi, kepatuhan, dan kemitraan yayasan.",
+      "leadershipEyebrow": "Dewan Pendiri & Pimpinan Inti",
+      "leadershipTitle": "Dipimpin oleh Penggerak Berdedikasi",
+      "leadershipSubtitle": "I Lead Foundation memadukan kepemimpinan strategis, tata kelola hukum, manajemen program, dan inovasi teknologi.",
+      "divisionsEyebrow": "Struktur Operasional",
+      "divisionsTitle": "Empat Divisi Pilar Pelaksana",
+      "divisionsSubtitle": "Setiap divisi dirancang untuk menjamin kualitas pelaksanaan program dan kemudahan koordinasi bagi mitra perusahaan maupun lembaga publik.",
+      "assuranceEyebrow": "Standar Kelembagaan",
+      "assuranceTitle": "Komitmen Tata Kelola untuk Mitra Strategis",
+      "assuranceItems": [
+        { "title": "Kepatuhan & Tata Kelola Hukum", "desc": "Seluruh kerja sama didukung dokumentasi kelembagaan yang tertib, transparan, dan akuntabel." },
+        { "title": "Eksekusi Program Terukur", "desc": "Tim perencana dan pelaksana lapangan bekerja dengan indikator capaian serta evaluasi berkala." },
+        { "title": "Sistem Pelaporan Digital", "desc": "Infrastruktur teknologi informasi memastikan transparansi data dan dokumentasi hasil kegiatan." }
+      ]
+    },
+    "news": {
+      "title": "Berita & Cerita",
+      "subtitle": "Gagasan, refleksi, dan kabar terbaru seputar kepemimpinan, pendidikan, dan pemberdayaan.",
+      "featuredBadge": "Artikel Pilihan",
+      "tabNews": "Berita & Gagasan",
+      "tabEvents": "Agenda & Forum",
+      "upcomingEventsTitle": "Agenda & Forum Mendatang",
+      "upcomingEventsSubtitle": "Forum kepemimpinan, lokakarya tata kelola, dan pertemuan lintas sektor bersama mitra."
+    },
+    "newsDetail": {
+      "title": "Detail Berita",
+      "publishedAt": "Diterbitkan",
+      "author": "Penulis",
+      "notFound": "Artikel yang Anda cari tidak ditemukan."
+    },
+    "events": {
+      "title": "Acara & Agenda",
+      "subtitle": "Informasi forum, simposium, dan lokakarya resmi I Lead Foundation.",
+      "featuredBadge": "Forum Utama Mendatang",
+      "cohostCta": "Ajukan Kolaborasi Forum",
+      "partnerBandEyebrow": "Kemitraan Acara & Forum",
+      "partnerBandTitle": "Bermitra sebagai Co-Host, Pembicara, atau Sponsor Forum",
+      "partnerBandSubtitle": "Perusahaan, kementerian, universitas, dan lembaga mitra dapat berkolaborasi dalam penyelenggaraan simposium dan lokakarya pengembangan kapasitas.",
+      "partnerModels": [
+        { "title": "Co-Host & Mitra Strategis", "desc": "Penyelenggaraan bersama forum kepemimpinan nasional maupun internasional dengan keterlibatan narasumber ahli." },
+        { "title": "Sponsor & Dukungan Beasiswa Forum", "desc": "Mendukung partisipasi peserta dari kalangan pemuda, akademisi, dan penggerak komunitas daerah." },
+        { "title": "Lokakarya Kustomisasi Institusi", "desc": "Sesi pelatihan tata kelola dan kepemimpinan yang disesuaikan dengan kebutuhan organisasi mitra." }
+      ]
+    },
+    "eventDetail": {
+      "title": "Detail Acara",
+      "date": "Tanggal",
+      "time": "Waktu",
+      "location": "Lokasi",
+      "status": "Status Pendaftaran",
+      "agenda": "Susunan Agenda",
+      "notFound": "Acara yang Anda cari tidak ditemukan."
+    },
+    "gallery": {
+      "title": "Galeri Dokumentasi",
+      "subtitle": "Dokumentasi kegiatan pengembangan kapasitas, forum diskusi, dan pemberdayaan komunitas."
+    },
+    "partnership": {
+      "title": "Kemitraan Strategis",
+      "subtitle": "Bekerja sama dengan I Lead Foundation untuk memperluas dampak pendidikan, kepemimpinan, dan kemanusiaan.",
+      "partnersEyebrow": "Jejaring Kolaborasi",
+      "partnersTitle": "Mitra Strategis Kami",
+      "partnersSubtitle": "Organisasi dan entitas yang berkolaborasi bersama I Lead Foundation dalam membangun ekosistem kepemimpinan dan pemberdayaan.",
+      "visitWebsite": "Kunjungi Situs Mitra",
+      "whyEyebrow": "Keunggulan Kemitraan",
+      "whyTitle": "Mengapa Bermitra dengan I Lead Foundation",
+      "whyItems": [
+        { "title": "Tata Kelola Akuntabel", "desc": "Pelaporan program yang terstruktur, terdokumentasi, dan transparan bagi perusahaan maupun lembaga publik." },
+        { "title": "Dampak Terukur & Relevan", "desc": "Program dirancang menjawab kebutuhan nyata pengembangan SDM, kepemimpinan, dan pemberdayaan masyarakat." },
+        { "title": "Fleksibilitas Skema Kolaborasi", "desc": "Dapat disesuaikan dengan mandat CSR/ESG korporasi, program kementerian/daerah, maupun inisiatif akademik." }
+      ],
+      "benefitsTitle": "Skema Kolaborasi Strategis",
+      "benefits": [
+        "Kemitraan program kepemimpinan dan beasiswa pemuda.",
+        "Dukungan riset, publikasi, dan forum diskusi internasional.",
+        "Kolaborasi tanggung jawab sosial (CSR) dan pemberdayaan ekonomi lokal.",
+        "Sinergi infrastruktur digital untuk lembaga sosial mitra."
+      ],
+      "fastTrackTitle": "Korespondensi Cepat Institusi",
+      "fastTrackDesc": "Untuk pengajuan proposal resmi atau diskusi kemitraan langsung, hubungi tim kami melalui:",
+      "formTitle": "Formulir Pengajuan Kemitraan"
+    },
+    "volunteer": {
+      "title": "Program Relawan",
+      "subtitle": "Bergabunglah bersama jejaring relawan I Lead Foundation untuk berkontribusi langsung di tengah masyarakat.",
+      "pillarsTitle": "Mengapa Menjadi Relawan?",
+      "pillars": [
+        "Terlibat dalam program pendidikan, kepemimpinan, dan aksi kemanusiaan.",
+        "Mendapatkan pembinaan kapasitas serta jejaring kolaboratif.",
+        "Berkontribusi secara fleksibel sesuai keahlian dan domisili."
+      ],
+      "formTitle": "Formulir Pendaftaran Relawan"
+    },
+    "transparency": {
+      "title": "Transparansi & Laporan",
+      "subtitle": "Komitmen kami terhadap tata kelola yang terbuka, akuntabel, dan dapat dipertanggungjawabkan kepada publik.",
+      "pillarsEyebrow": "Standar Akuntabilitas",
+      "pillarsTitle": "Empat Pilar Transparansi Kelembagaan",
+      "pillars": [
+        { "title": "Keterbukaan Informasi", "desc": "Publikasi berkala mengenai struktur tata kelola, arah program, dan capaian kegiatan yayasan." },
+        { "title": "Akuntabilitas Keuangan", "desc": "Pencatatan penerimaan dan penyaluran dana program yang tertib, terstruktur, dan dapat ditelusuri." },
+        { "title": "Kepatuhan & Etika", "desc": "Menjalankan operasional lembaga sesuai peraturan perundang-undangan dan kode etik organisasi." },
+        { "title": "Evaluasi Dampak", "desc": "Pengukuran hasil program berbasis indikator yang jelas untuk mitra perusahaan maupun publik." }
+      ],
+      "docsEyebrow": "Repositori Publik",
+      "docsTitle": "Dokumen Tata Kelola & Laporan",
+      "docsSubtitle": "Pilih kategori untuk meninjau ringkasan dokumen tata kelola, keuangan, dan laporan dampak program.",
+      "allDocs": "Semua Dokumen",
+      "viewBrief": "Lihat Ringkasan Dokumen",
+      "requestCopy": "Ajukan Salinan Resmi",
+      "dueDiligenceEyebrow": "Uji Tuntas Mitra",
+      "dueDiligenceTitle": "Terbuka untuk Uji Tuntas Perusahaan & Lembaga Publik",
+      "dueDiligenceDesc": "Perusahaan, kementerian, dan lembaga mitra dapat mengajukan permintaan dokumen legalitas, profil tata kelola, serta laporan program resmi untuk keperluan kemitraan CSR atau kolaborasi kelembagaan.",
+      "statusLabel": "Status",
+      "yearLabel": "Tahun"
+    },
+    "contact": {
+      "title": "Hubungi Kami",
+      "subtitle": "Kami terbuka untuk pertanyaan umum, kolaborasi program, dan korespondensi kelembagaan.",
+      "channelsEyebrow": "Saluran Resmi",
+      "channelsTitle": "Terhubung Langsung dengan Tim Kami",
+      "infoTitle": "Informasi Kontak Resmi",
+      "addressLabel": "Sekretariat",
+      "addressValue": "Indonesia",
+      "emailLabel": "Email Resmi",
+      "emailValue": "IleadFoundation19@gmail.com",
+      "emailAction": "Kirim Email Resmi",
+      "whatsappLabel": "WhatsApp Resmi",
+      "whatsappValue": "085603088178",
+      "whatsappAction": "Chat via WhatsApp",
+      "hoursLabel": "Jam Operasional",
+      "hoursValue": "Senin – Jumat, 09:00 – 17:00 WIB",
+      "deskEyebrow": "Meja Korespondensi",
+      "deskTitle": "Layanan Komunikasi Kelembagaan",
+      "deskSubtitle": "Tim kami siap menindaklanjuti setiap komunikasi dari perusahaan, kementerian/lembaga negara, institusi pendidikan, maupun masyarakat umum.",
+      "deskItems": [
+        { "title": "Korporasi & Program CSR", "desc": "Penjajakan kerja sama program tanggung jawab sosial, sponsor kegiatan, dan penguatan SDM." },
+        { "title": "Lembaga Negara & Publik", "desc": "Koordinasi program kepemimpinan pemuda, forum diskusi kebijakan, dan pemberdayaan komunitas." },
+        { "title": "Media, Akademisi & Relawan", "desc": "Permintaan wawancara, kolaborasi riset, serta informasi keterlibatan relawan." }
+      ],
+      "formTitle": "Kirim Pesan Resmi"
+    },
+    "privacy": {
+      "title": "Kebijakan Privasi",
+      "subtitle": "Komitmen I Lead Foundation dalam melindungi privasi dan informasi pengunjung situs.",
+      "sections": [
+        {
+          "heading": "1. Pengumpulan Informasi",
+          "body": "I Lead Foundation menghargai privasi setiap pengunjung. Informasi yang Anda sampaikan melalui formulir kontak, kemitraan, maupun pendaftaran relawan digunakan semata-mata untuk keperluan komunikasi kelembagaan dan tindak lanjut program."
+        },
+        {
+          "heading": "2. Preferensi Bahasa",
+          "body": "Pilihan bahasa (Indonesia atau Inggris) disimpan secara lokal di peramban Anda untuk menjaga kenyamanan dan konsistensi navigasi di seluruh halaman."
+        },
+        {
+          "heading": "3. Keamanan & Kerahasiaan Data",
+          "body": "Kami menjaga kerahasiaan data pribadi pengunjung serta tidak memperjualbelikan atau membagikan informasi tersebut kepada pihak ketiga tanpa persetujuan yang sah."
+        }
+      ]
+    },
+    "notFound": {
+      "title": "Halaman Tidak Ditemukan",
+      "description": "Maaf, halaman yang Anda cari tidak tersedia atau telah dipindahkan.",
+      "backHome": "Kembali ke Beranda"
+    }
+  },
+  "forms": {
+    "successTitle": "Pengajuan Berhasil Dikirim",
+    "successMessage": "Terima kasih telah menghubungi I Lead Foundation. Tim kami akan meninjau pengajuan Anda dan segera menghubungi kembali.",
+    "fields": {
+      "fullName": "Nama Lengkap",
+      "email": "Alamat Email",
+      "phone": "Nomor Telepon / WhatsApp",
+      "organization": "Nama Organisasi / Institusi",
+      "partnershipType": "Jenis Kemitraan",
+      "interestArea": "Minat Bidang Relawan",
+      "city": "Kota / Domisili",
+      "subject": "Subjek Pesan",
+      "message": "Pesan / Detail Pengajuan"
+    },
+    "options": {
+      "select": "-- Pilih Opsi --",
+      "programPartner": "Kemitraan Program",
+      "csr": "Dukungan CSR / Filantropi",
+      "academic": "Kolaborasi Akademik / Riset",
+      "media": "Mitra Media & Publikasi",
+      "education": "Pendidikan & Pengajaran",
+      "event": "Panitia Acara & Logistik",
+      "digital": "Teknologi & Media Digital",
+      "humanitarian": "Aksi Sosial & Kemanusiaan"
+    },
+    "errors": {
+      "required": "Kolom ini wajib diisi.",
+      "email": "Masukkan format alamat email yang valid.",
+      "minLength": "Pesan minimal terdiri dari 10 karakter."
+    }
+  }
+}
