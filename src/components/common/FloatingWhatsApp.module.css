@@ -1,10 +1,10 @@
 .floatingBtn {
   position: fixed;
-  right: max(1.25rem, env(safe-area-inset-right));
-  bottom: max(1.25rem, env(safe-area-inset-bottom));
+  right: max(0.9rem, env(safe-area-inset-right));
+  bottom: max(0.9rem, env(safe-area-inset-bottom));
   z-index: var(--z-sticky);
-  width: 56px;
-  height: 56px;
+  width: 50px;
+  height: 50px;
   border-radius: var(--radius-full);
   background-color: #25D366;
   color: var(--color-white);
@@ -17,6 +17,15 @@
     transform var(--transition-fast),
     background-color var(--transition-fast),
     box-shadow var(--transition-fast);
+}
+
+@media (min-width: 640px) {
+  .floatingBtn {
+    right: max(1.25rem, env(safe-area-inset-right));
+    bottom: max(1.25rem, env(safe-area-inset-bottom));
+    width: 56px;
+    height: 56px;
+  }
 }
 
 .floatingBtn:hover {

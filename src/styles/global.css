@@ -47,6 +47,17 @@
   border: 0;
 }
 
+/* Prevent long words/emails from overflowing 320px-375px screens */
+p,
+h1,
+h2,
+h3,
+h4,
+li,
+a {
+  overflow-wrap: break-word;
+}
+
 /* Focus visibility for keyboard accessibility */
 :focus-visible {
   outline: 2px solid var(--color-gold-primary);

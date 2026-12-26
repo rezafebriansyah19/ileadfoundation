@@ -16,7 +16,15 @@
     transform var(--transition-fast),
     box-shadow var(--transition-fast);
   text-decoration: none;
-  white-space: nowrap;
+  white-space: normal;
+  text-align: center;
+  max-width: 100%;
+}
+
+@media (min-width: 480px) {
+  .button {
+    white-space: nowrap;
+  }
 }
 
 .button:active {
