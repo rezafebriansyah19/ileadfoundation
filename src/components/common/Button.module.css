@@ -70,24 +70,25 @@
 }
 
 .secondary {
-  background-color: var(--color-white);
-  color: var(--color-primary);
+  background-color: var(--color-surface-elevated);
+  color: var(--color-heading);
   border-color: var(--color-border);
 }
 
 .secondary:hover {
   background-color: var(--color-light-blue);
-  border-color: var(--color-primary-light);
+  border-color: var(--color-accent-blue);
 }
 
 .outline {
   background-color: transparent;
-  color: var(--color-primary);
-  border-color: var(--color-primary);
+  color: var(--color-heading);
+  border-color: var(--color-accent-blue);
 }
 
 .outline:hover {
-  background-color: var(--color-primary);
+  background-color: var(--color-primary-light);
+  border-color: var(--color-primary-light);
   color: var(--color-white);
 }
 

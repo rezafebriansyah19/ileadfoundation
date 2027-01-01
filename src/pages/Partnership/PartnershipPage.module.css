@@ -13,7 +13,7 @@
 }
 
 .partnerCard {
-  background-color: var(--color-white);
+  background-color: var(--color-surface-elevated);
   border: 1px solid var(--color-border);
   border-top: 4px solid var(--color-gold);
   border-radius: var(--radius-xl);
@@ -177,7 +177,7 @@
   align-items: flex-start;
   gap: var(--space-3);
   padding: var(--space-4);
-  background-color: var(--color-white);
+  background-color: var(--color-surface-elevated);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
   font-size: var(--text-sm);

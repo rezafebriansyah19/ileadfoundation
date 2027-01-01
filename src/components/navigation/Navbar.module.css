@@ -2,7 +2,7 @@
   position: sticky;
   top: 0;
   z-index: var(--z-sticky);
-  background-color: var(--color-white);
+  background-color: var(--color-surface);
   border-bottom: 1px solid var(--color-border);
   box-shadow: var(--shadow-xs);
   transition:
@@ -17,6 +17,10 @@
   -webkit-backdrop-filter: blur(12px);
   border-bottom-color: rgba(245, 170, 0, 0.4);
   box-shadow: var(--shadow-md);
+}
+
+:global([data-theme='dark']) .scrolled {
+  background-color: rgba(13, 23, 41, 0.94);
 }
 
 /* Top Executive Utility Strip */
@@ -70,6 +74,32 @@
   width: 1px;
   height: 12px;
   background-color: rgba(255, 255, 255, 0.25);
+}
+
+.topMiniLogo {
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.topSocialIcons {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.topSocialIconLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  transition: transform var(--transition-fast);
+}
+
+.topSocialIconLink:hover {
+  transform: scale(1.1);
 }
 
 .topLinks {
@@ -221,7 +251,7 @@
   top: 100%;
   left: 0;
   min-width: 220px;
-  background-color: var(--color-white);
+  background-color: var(--color-surface-elevated);
   border: 1px solid var(--color-border);
   border-top: 3px solid var(--color-gold);
   border-radius: var(--radius-md);
@@ -309,7 +339,7 @@
 }
 
 .mobileDrawer {
-  background-color: var(--color-white);
+  background-color: var(--color-surface);
   border-top: 1px solid var(--color-border);
   padding: var(--space-4) var(--container-padding) max(1.5rem, env(safe-area-inset-bottom));
   max-height: calc(100dvh - 68px);

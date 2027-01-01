@@ -23,10 +23,11 @@ body {
   font-size: var(--text-base);
   line-height: var(--leading-normal);
   color: var(--color-text-primary);
-  background-color: var(--color-white);
+  background-color: var(--color-surface);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: clip;
+  transition: background-color var(--transition-base), color var(--transition-base);
 }
 
 h1,
@@ -36,7 +37,7 @@ h4,
 h5,
 h6 {
   font-family: var(--font-heading);
-  color: var(--color-navy-primary);
+  color: var(--color-heading);
   line-height: var(--leading-tight);
   font-weight: 700;
 }

@@ -1,7 +1,8 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, Mail, MessageCircle } from 'lucide-react';
+import { ArrowRight, MapPin } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import logoImg from '@/assets/I Lead Foundation Logo.png';
+import { OFFICIAL_CONTACT, SOCIAL_LINKS } from '@/data/contactInfo';
 import Button from '@/components/common/Button';
 import { ROUTES } from '@/utils/constants';
 import styles from './Footer.module.css';
@@ -46,21 +47,27 @@ function Footer() {
           <p className={styles.about}>{t('layout.footerAbout')}</p>
 
           <div className={styles.contactPills}>
+            {SOCIAL_LINKS.map((soc) => (
+              <a
+                key={soc.id}
+                href={soc.href}
+                target={soc.id === 'email' ? undefined : '_blank'}
+                rel={soc.id === 'email' ? undefined : 'noopener noreferrer'}
+                className={styles.contactPill}
+                title={`${soc.name}: ${soc.handle}`}
+              >
+                <img src={soc.logo} alt={soc.name} className={styles.socialLogo} />
+                <span>{soc.id === 'instagram' || soc.id === 'tiktok' ? soc.name : soc.handle}</span>
+              </a>
+            ))}
             <a
-              href="mailto:IleadFoundation19@gmail.com"
-              className={styles.contactPill}
-            >
-              <Mail size={14} aria-hidden="true" />
-              <span>IleadFoundation19@gmail.com</span>
-            </a>
-            <a
-              href="https://wa.me/6285603088178"
+              href={OFFICIAL_CONTACT.mapsHref}
               target="_blank"
               rel="noopener noreferrer"
               className={styles.contactPill}
             >
-              <MessageCircle size={14} aria-hidden="true" />
-              <span>085603088178</span>
+              <MapPin size={15} aria-hidden="true" />
+              <span>Google Maps</span>
             </a>
           </div>
         </div>

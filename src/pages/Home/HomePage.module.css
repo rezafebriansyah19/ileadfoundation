@@ -47,7 +47,7 @@
 
 .visionCard,
 .missionCard {
-  background-color: var(--color-white);
+  background-color: var(--color-surface-elevated);
   border: 1px solid var(--color-gray-border);
   border-radius: var(--radius-lg);
   padding: var(--space-5);

@@ -5,14 +5,14 @@ import {
   ArrowRight,
   ChevronDown,
   Handshake,
-  Mail,
   Menu,
-  MessageCircle,
   X,
 } from 'lucide-react';
 import logoImg from '@/assets/I Lead Foundation Logo.png';
+import { OFFICIAL_CONTACT, SOCIAL_LINKS } from '@/data/contactInfo';
 import { ROUTES } from '@/utils/constants';
 import LanguageSwitcher from '@/components/common/LanguageSwitcher';
+import ThemeToggle from '@/components/common/ThemeToggle';
 import Button from '@/components/common/Button';
 import styles from './Navbar.module.css';
 
@@ -122,22 +122,38 @@ function Navbar() {
         <div className={`container ${styles.topBarInner}`}>
           <div className={styles.topContacts}>
             <a
-              href="mailto:IleadFoundation19@gmail.com"
+              href={OFFICIAL_CONTACT.emailHref}
               className={styles.topContactLink}
             >
-              <Mail size={13} aria-hidden="true" />
-              <span>IleadFoundation19@gmail.com</span>
+              <img src={OFFICIAL_CONTACT.emailLogo} alt="" className={styles.topMiniLogo} />
+              <span>{OFFICIAL_CONTACT.email}</span>
             </a>
             <span className={styles.topDivider} aria-hidden="true" />
             <a
-              href="https://wa.me/6285603088178"
+              href={OFFICIAL_CONTACT.whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
               className={styles.topContactLink}
             >
-              <MessageCircle size={13} aria-hidden="true" />
-              <span>085603088178</span>
+              <img src={OFFICIAL_CONTACT.waLogo} alt="" className={styles.topMiniLogo} />
+              <span>{OFFICIAL_CONTACT.whatsappDisplay}</span>
             </a>
+            <span className={styles.topDivider} aria-hidden="true" />
+            <div className={styles.topSocialIcons}>
+              {SOCIAL_LINKS.slice(0, 2).map((soc) => (
+                <a
+                  key={soc.id}
+                  href={soc.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={styles.topSocialIconLink}
+                  aria-label={soc.name}
+                  title={`${soc.name} (${soc.handle})`}
+                >
+                  <img src={soc.logo} alt={soc.name} className={styles.topMiniLogo} />
+                </a>
+              ))}
+            </div>
           </div>
 
           <div className={styles.topLinks}>
@@ -244,6 +260,7 @@ function Navbar() {
         </nav>
 
         <div className={styles.actions}>
+          <ThemeToggle />
           <LanguageSwitcher />
           <div className={styles.desktopCta}>
             <Link

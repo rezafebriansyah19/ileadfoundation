@@ -5,8 +5,6 @@ import {
   Globe2,
   GraduationCap,
   Landmark,
-  Mail,
-  MessageCircle,
   ShieldCheck,
   TrendingUp,
 } from 'lucide-react';
@@ -16,6 +14,7 @@ import SectionHeader from '@/components/common/SectionHeader';
 import InquiryForm from '@/components/forms/InquiryForm';
 import useDocumentTitle from '@/hooks/useDocumentTitle';
 import useLocalizedValue from '@/hooks/useLocalizedValue';
+import { OFFICIAL_CONTACT } from '@/data/contactInfo';
 import { PARTNERS_DATA } from '@/data/partners';
 import heroPartnerImg from '@/assets/3.jpeg';
 import styles from './PartnershipPage.module.css';
@@ -155,20 +154,28 @@ function PartnershipPage() {
               </p>
               <div className={styles.fastTrackLinks}>
                 <a
-                  href="mailto:IleadFoundation19@gmail.com"
+                  href={OFFICIAL_CONTACT.emailHref}
                   className={styles.fastLink}
                 >
-                  <Mail size={15} aria-hidden="true" />
-                  <span>IleadFoundation19@gmail.com</span>
+                  <img
+                    src={OFFICIAL_CONTACT.emailLogo}
+                    alt=""
+                    style={{ width: 18, height: 18, borderRadius: 4, objectFit: 'cover' }}
+                  />
+                  <span>{OFFICIAL_CONTACT.email}</span>
                 </a>
                 <a
-                  href="https://wa.me/6285603088178"
+                  href={OFFICIAL_CONTACT.whatsappHref}
                   target="_blank"
                   rel="noopener noreferrer"
                   className={styles.fastLink}
                 >
-                  <MessageCircle size={15} aria-hidden="true" />
-                  <span>085603088178</span>
+                  <img
+                    src={OFFICIAL_CONTACT.waLogo}
+                    alt=""
+                    style={{ width: 18, height: 18, borderRadius: 4, objectFit: 'cover' }}
+                  />
+                  <span>{OFFICIAL_CONTACT.whatsappDisplay}</span>
                 </a>
               </div>
             </div>

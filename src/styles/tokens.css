@@ -1,28 +1,32 @@
 /* ==========================================================================
-   I Lead Foundation — Design System Tokens
+   I Lead Foundation — Design System Tokens (Light & Dark Themes)
    ========================================================================== */
 
 :root {
-  /* Primary Brand Colors */
+  /* Brand Colors */
   --color-primary: #092B68;        /* Deep Navy */
   --color-primary-light: #0757B8;  /* Royal Blue */
   --color-gold: #F5AA00;           /* Gold */
   --color-dark: #071B3B;           /* Dark Navy */
-  --color-white: #FFFFFF;          /* White */
+  --color-white: #FFFFFF;          /* Pure White */
 
-  /* Supporting Colors */
-  --color-background: #F5F7FA;     /* Light Gray */
-  --color-light-blue: #EAF2FC;     /* Light Blue */
-  --color-light-gold: #FFF5D9;     /* Soft Gold */
-  --color-text: #17243A;           /* Text Primary */
-  --color-text-secondary: #64748B; /* Text Secondary */
-  --color-border: #E2E8F0;         /* Border */
+  /* Theme-aware Surface & Text Tokens (Light Default) */
+  --color-surface: #FFFFFF;
+  --color-surface-elevated: #FFFFFF;
+  --color-background: #F5F7FA;
+  --color-light-blue: #EAF2FC;
+  --color-light-gold: #FFF5D9;
+  --color-text: #17243A;
+  --color-text-secondary: #64748B;
+  --color-heading: #092B68;
+  --color-accent-blue: #0757B8;
+  --color-border: #E2E8F0;
 
-  /* Semantic Aliases (mapped to official palette for consistency) */
-  --color-navy-primary: var(--color-primary);
+  /* Semantic Aliases */
+  --color-navy-primary: var(--color-heading);
   --color-navy-deep: var(--color-dark);
   --color-navy-dark: var(--color-dark);
-  --color-navy-soft: var(--color-primary-light);
+  --color-navy-soft: var(--color-accent-blue);
 
   --color-gold-primary: var(--color-gold);
   --color-gold-light: #FFCA4D;
@@ -42,7 +46,7 @@
   --color-warning-bg: var(--color-light-gold);
   --color-error: #DC2626;
   --color-error-bg: #FEF2F2;
-  --color-info: var(--color-primary-light);
+  --color-info: var(--color-accent-blue);
   --color-info-bg: var(--color-light-blue);
 
   /* Typography */
@@ -110,4 +114,31 @@
   --z-sticky: 30;
   --z-drawer: 40;
   --z-modal: 50;
+}
+
+/* ==========================================================================
+   Dark Mode Overrides — High-Contrast Executive Navy Palette
+   ========================================================================== */
+[data-theme='dark'] {
+  --color-surface: #0D1729;
+  --color-surface-elevated: #13213A;
+  --color-background: #08101E;
+  --color-light-blue: rgba(59, 130, 246, 0.16);
+  --color-light-gold: rgba(245, 170, 0, 0.16);
+  --color-text: #F1F5F9;
+  --color-text-secondary: #94A3B8;
+  --color-heading: #F8FAFC;
+  --color-accent-blue: #60A5FA;
+  --color-border: #233554;
+
+  --color-gold-dark: #FFCA4D;
+  --color-success: #4ADE80;
+  --color-success-bg: rgba(34, 197, 94, 0.16);
+  --color-error: #F87171;
+  --color-error-bg: rgba(239, 68, 68, 0.16);
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.48);
+  --shadow-lg: 0 14px 36px rgba(0, 0, 0, 0.58);
 }

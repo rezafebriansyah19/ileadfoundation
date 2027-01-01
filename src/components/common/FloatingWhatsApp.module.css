@@ -3,19 +3,18 @@
   right: max(0.9rem, env(safe-area-inset-right));
   bottom: max(0.9rem, env(safe-area-inset-bottom));
   z-index: var(--z-sticky);
-  width: 50px;
-  height: 50px;
+  width: 52px;
+  height: 52px;
   border-radius: var(--radius-full);
-  background-color: #25D366;
-  color: var(--color-white);
+  background-color: var(--color-white);
+  overflow: hidden;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 8px 24px rgba(9, 43, 104, 0.24);
+  box-shadow: 0 8px 24px rgba(9, 43, 104, 0.28);
   border: 2px solid var(--color-white);
   transition:
     transform var(--transition-fast),
-    background-color var(--transition-fast),
     box-shadow var(--transition-fast);
 }
 
@@ -23,17 +22,22 @@
   .floatingBtn {
     right: max(1.25rem, env(safe-area-inset-right));
     bottom: max(1.25rem, env(safe-area-inset-bottom));
-    width: 56px;
-    height: 56px;
+    width: 58px;
+    height: 58px;
   }
 }
 
 .floatingBtn:hover {
-  background-color: #1EBE5D;
   transform: translateY(-3px);
-  box-shadow: 0 12px 28px rgba(9, 43, 104, 0.3);
+  box-shadow: 0 12px 28px rgba(9, 43, 104, 0.36);
 }
 
 .floatingBtn:active {
   transform: scale(0.96);
+}
+
+.waLogo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }

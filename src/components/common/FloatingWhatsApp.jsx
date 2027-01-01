@@ -1,4 +1,4 @@
-import { MessageCircle } from 'lucide-react';
+import { OFFICIAL_CONTACT } from '@/data/contactInfo';
 import { useTranslation } from 'react-i18next';
 import styles from './FloatingWhatsApp.module.css';
 
@@ -11,14 +11,18 @@ function FloatingWhatsApp() {
 
   return (
     <a
-      href="https://wa.me/6285603088178"
+      href={OFFICIAL_CONTACT.whatsappHref}
       target="_blank"
       rel="noopener noreferrer"
       className={styles.floatingBtn}
       aria-label={label}
-      title="WhatsApp: 085603088178"
+      title={`WhatsApp: ${OFFICIAL_CONTACT.whatsappDisplay}`}
     >
-      <MessageCircle size={26} aria-hidden="true" />
+      <img
+        src={OFFICIAL_CONTACT.waLogo}
+        alt="WhatsApp"
+        className={styles.waLogo}
+      />
     </a>
   );
 }
