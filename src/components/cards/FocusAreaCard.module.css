@@ -42,7 +42,7 @@
   height: 44px;
   border-radius: var(--radius-md);
   background-color: var(--color-gold-subtle);
-  color: var(--color-navy-primary);
+  color: var(--color-heading);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -51,7 +51,7 @@
 
 .title {
   font-size: var(--text-lg);
-  color: var(--color-navy-primary);
+  color: var(--color-heading);
   margin-bottom: var(--space-2);
 }
 
@@ -100,10 +100,10 @@
   font-family: var(--font-heading);
   font-size: var(--text-sm);
   font-weight: 600;
-  color: var(--color-primary-light);
+  color: var(--color-accent-blue);
   transition: color var(--transition-fast);
 }
 
 .exploreLink:hover {
-  color: var(--color-primary);
+  color: var(--color-heading);
 }

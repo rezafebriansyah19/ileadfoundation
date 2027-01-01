@@ -121,7 +121,7 @@
 
 .name {
   font-size: var(--text-xl);
-  color: var(--color-navy-primary);
+  color: var(--color-heading);
   margin-bottom: var(--space-1);
 }
 
@@ -154,7 +154,7 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: var(--color-navy-primary);
+  color: var(--color-heading);
   margin-bottom: var(--space-2);
 }
 

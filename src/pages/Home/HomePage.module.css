@@ -3,7 +3,7 @@
 }
 
 .navySection {
-  background-color: var(--color-navy-primary);
+  background: linear-gradient(155deg, var(--color-primary) 0%, var(--color-dark) 100%);
   color: var(--color-white);
 }
 
@@ -74,7 +74,7 @@
   height: 48px;
   border-radius: var(--radius-md);
   background-color: var(--color-gold-subtle);
-  color: var(--color-navy-primary);
+  color: var(--color-heading);
   display: inline-flex;
   align-items: center;
   justify-content: center;

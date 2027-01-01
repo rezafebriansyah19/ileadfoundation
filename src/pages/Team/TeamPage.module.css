@@ -53,14 +53,14 @@
 
 .leaderName {
   font-size: var(--text-base);
-  color: var(--color-primary);
+  color: var(--color-heading);
   margin-bottom: 2px;
 }
 
 .leaderRole {
   font-size: var(--text-xs);
   font-weight: 600;
-  color: var(--color-primary-light);
+  color: var(--color-accent-blue);
 }
 
 .centerBtn {
@@ -106,7 +106,7 @@
   height: 46px;
   border-radius: var(--radius-md);
   background-color: var(--color-light-blue);
-  color: var(--color-primary-light);
+  color: var(--color-accent-blue);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -126,7 +126,7 @@
 
 .divisionTitle {
   font-size: var(--text-lg);
-  color: var(--color-primary);
+  color: var(--color-heading);
   margin-bottom: var(--space-2);
 }
 

@@ -74,7 +74,7 @@
 
 .forumTitle {
   font-size: clamp(1.35rem, 2.3vw, 1.85rem);
-  color: var(--color-primary);
+  color: var(--color-heading);
   margin-bottom: var(--space-3);
 }
 

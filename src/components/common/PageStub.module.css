@@ -21,7 +21,7 @@
 
 .title {
   font-size: var(--text-3xl);
-  color: var(--color-navy-primary);
+  color: var(--color-heading);
   margin-bottom: var(--space-3);
 }
 

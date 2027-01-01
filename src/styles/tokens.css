@@ -23,7 +23,7 @@
   --color-border: #E2E8F0;
 
   /* Semantic Aliases */
-  --color-navy-primary: var(--color-heading);
+  --color-navy-primary: var(--color-primary);
   --color-navy-deep: var(--color-dark);
   --color-navy-dark: var(--color-dark);
   --color-navy-soft: var(--color-accent-blue);

@@ -20,7 +20,7 @@
 
 .filterPill:hover {
   border-color: var(--color-primary-light);
-  color: var(--color-primary);
+  color: var(--color-heading);
 }
 
 .filterPillActive {
@@ -124,7 +124,7 @@
   height: 44px;
   border-radius: var(--radius-md);
   background-color: var(--color-light-blue);
-  color: var(--color-primary-light);
+  color: var(--color-accent-blue);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -133,7 +133,7 @@
 
 .title {
   font-size: clamp(1.25rem, 2.2vw, 1.6rem);
-  color: var(--color-primary);
+  color: var(--color-heading);
 }
 
 .description {
@@ -149,7 +149,7 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: var(--color-primary);
+  color: var(--color-heading);
   margin-bottom: var(--space-3);
 }
 

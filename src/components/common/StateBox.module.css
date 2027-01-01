@@ -16,14 +16,14 @@
 }
 
 .spinner {
-  color: var(--color-navy-primary);
+  color: var(--color-heading);
   margin-bottom: var(--space-3);
   animation: spin 0.9s linear infinite;
 }
 
 .title {
   font-size: var(--text-lg);
-  color: var(--color-navy-primary);
+  color: var(--color-heading);
   margin-bottom: var(--space-2);
 }
 

@@ -84,7 +84,7 @@
 
 .pill:hover {
   border-color: var(--color-navy-primary);
-  color: var(--color-navy-primary);
+  color: var(--color-heading);
 }
 
 .pillActive {
@@ -200,5 +200,5 @@
 .metaValue {
   font-size: var(--text-sm);
   font-weight: 600;
-  color: var(--color-navy-primary);
+  color: var(--color-heading);
 }

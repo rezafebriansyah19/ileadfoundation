@@ -3,14 +3,18 @@
 }
 
 .navy {
-  background-color: var(--color-navy-primary);
+  background: linear-gradient(155deg, var(--color-primary) 0%, var(--color-dark) 100%);
   color: var(--color-white);
 }
 
 .light {
-  background-color: var(--color-gray-light);
-  color: var(--color-navy-primary);
-  border-top: 1px solid var(--color-gray-border);
+  background-color: var(--color-background);
+  color: var(--color-heading);
+  border-top: 1px solid var(--color-border);
+}
+
+.light .title {
+  color: var(--color-heading);
 }
 
 .inner {

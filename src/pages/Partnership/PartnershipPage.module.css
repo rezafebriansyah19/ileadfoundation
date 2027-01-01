@@ -58,13 +58,13 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: var(--color-primary-light);
+  color: var(--color-accent-blue);
   margin-bottom: var(--space-1);
 }
 
 .partnerName {
   font-size: var(--text-xl);
-  color: var(--color-primary);
+  color: var(--color-heading);
   margin-bottom: var(--space-4);
 }
 
@@ -77,7 +77,7 @@
   padding: 0.55rem 1.2rem;
   border-radius: var(--radius-md);
   background-color: var(--color-light-blue);
-  color: var(--color-primary);
+  color: var(--color-heading);
   font-family: var(--font-heading);
   font-size: var(--text-sm);
   font-weight: 600;
@@ -169,7 +169,7 @@
 
 .modelsTitle {
   font-size: var(--text-xl);
-  color: var(--color-primary);
+  color: var(--color-heading);
 }
 
 .modelItem {
@@ -186,7 +186,7 @@
 }
 
 .modelIcon {
-  color: var(--color-primary-light);
+  color: var(--color-accent-blue);
   flex-shrink: 0;
   margin-top: 2px;
 }
@@ -199,7 +199,7 @@
 .fastTrackTitle {
   font-size: var(--text-sm);
   font-weight: 700;
-  color: var(--color-primary);
+  color: var(--color-heading);
   margin-bottom: var(--space-1);
 }
 
@@ -221,10 +221,10 @@
   gap: var(--space-2);
   font-size: var(--text-sm);
   font-weight: 600;
-  color: var(--color-primary-light);
+  color: var(--color-accent-blue);
 }
 
 .fastLink:hover {
-  color: var(--color-primary);
+  color: var(--color-heading);
   text-decoration: underline;
 }
